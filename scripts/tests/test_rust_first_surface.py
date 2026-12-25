@@ -151,7 +151,7 @@ class RustFirstSurfaceTests(unittest.TestCase):
         self.assertIn("workflow-verifier-report/1", readme)
         self.assertIn("release-evidence-v4", readme)
         self.assertIn("workflow-verifier lsp", readme)
-        self.assertIn("uses: P4suta/workflow-verifier@", readme)
+        self.assertIn("uses: 34dipity/workflow-verifier@", readme)
         for relative in (
             "README.md",
             "docs/evaluation.md",

@@ -38,7 +38,7 @@ class RenovateConfigTests(unittest.TestCase):
 
     def test_repository_config_extends_the_shared_preset(self) -> None:
         document = json.loads((ROOT / REPOSITORY_CONFIG).read_text(encoding="utf-8"))
-        self.assertEqual(document["extends"], ["github>P4suta/renovate-config"])
+        self.assertEqual(document["extends"], ["github>34dipity/renovate-config"])
 
     def test_dependency_automation_never_edits_frozen_inputs(self) -> None:
         for relative in (REPOSITORY_CONFIG, Path("renovate.local.json5")):
