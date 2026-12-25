@@ -1,10 +1,8 @@
 # Security policy
 
-Please report vulnerabilities privately through
-[GitHub Security Advisories](https://github.com/P4suta/workflow-verifier/security/advisories/new).
-Do not include credentials, private workflow source, or runner evidence in a
-public issue. Supported releases and compatibility guarantees are documented
-in `docs/compatibility.md`.
+Please report vulnerabilities privately through [GitHub Security Advisories](https://github.com/34dipity/workflow-verifier/security/advisories/new).
+Do not include credentials, private workflow source, or runner evidence in a public issue.
+Supported releases and compatibility guarantees are documented in `docs/compatibility.md`.
 
 Version `0.1.0` is the planned first supported line. Until the signed `v0.1.0`
 tag and GitHub Release exist, this repository contains a release candidate, not

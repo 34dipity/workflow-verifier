@@ -1,9 +1,8 @@
 # Governance
 
-`workflow-verifier` currently has one maintainer, `@P4suta`. There is no second
-maintainer or standing independent reviewer. `@P4suta` owns release decisions,
-security coordination, compatibility policy, and final review of semantic and
-containment boundaries.
+`workflow-verifier` currently has one maintainer, `@34dipity`.
+There is no second maintainer or standing independent reviewer.
+`@34dipity` owns release decisions, security coordination, compatibility policy, and final review of semantic and containment boundaries.
 
 Decisions are evidence-driven and recorded in issues or pull requests. Changes
 to versioned protocols, public schemas, stable exit codes, proof-state meaning,
