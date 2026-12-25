@@ -10,11 +10,7 @@ homepage = "https://github.com/P4suta/workflow-verifier"
 documentation = "https://docs.rs/workflow-verifier"
 readme = "README.md"
 keywords = ["ci", "security", "workflow", "static-analysis", "sandbox"]
-categories = [
-  "command-line-utilities",
-  "development-tools",
-  "parser-implementations",
-]
+categories = ["command-line-utilities", "development-tools", "parser-implementations"]
 build = "build.rs"
 include = [
   "/Cargo.toml",
@@ -96,11 +92,7 @@ sha2 = "=0.10.9"
 toml = "=1.1.4"
 unicode-normalization = "=0.1.25"
 url = "=2.5.9"
-rustls = { version = "=0.23.49", default-features = false, features = [
-  "aws-lc-rs",
-  "std",
-  "tls12",
-] }
+rustls = { version = "=0.23.46", default-features = false, features = ["aws-lc-rs", "std", "tls12"] }
 rustls-native-certs = "=0.8.3"
 zeroize = "=1.9.0"
 
