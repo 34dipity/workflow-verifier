@@ -7,8 +7,8 @@ description:
 maintainer: ["workflow-verifier contributors"]
 authors: ["workflow-verifier contributors"]
 license: "MIT OR Apache-2.0"
-homepage: "https://github.com/P4suta/workflow-verifier"
-bug-reports: "https://github.com/P4suta/workflow-verifier/issues"
+homepage: "https://github.com/34dipity/workflow-verifier"
+bug-reports: "https://github.com/34dipity/workflow-verifier/issues"
 depends: [
   "ocaml" {>= "5.4" & < "5.6"}
   "dune" {>= "3.24" & = "3.24.2"}
@@ -30,5 +30,5 @@ build: [
     "@doc" {with-doc}
   ]
 ]
-dev-repo: "git+https://github.com/P4suta/workflow-verifier.git"
+dev-repo: "git+https://github.com/34dipity/workflow-verifier.git"
 x-maintenance-intent: ["(latest)"]
