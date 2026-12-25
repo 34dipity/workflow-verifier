@@ -94,7 +94,7 @@ let command_info name doc =
         `S Manpage.s_bugs;
         `P
           "Report defects at \
-           https://github.com/P4suta/workflow-verifier/issues.";
+           https://github.com/34dipity/workflow-verifier/issues.";
       ]
 
 let check_cmd =

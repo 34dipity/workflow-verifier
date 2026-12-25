@@ -63,7 +63,7 @@ The Action source is included, but its release tag and matching binary archive r
 After protected publication, install the verified binary and use:
 
 ```yaml
-- uses: P4suta/workflow-verifier@v0.1.0
+- uses: 34dipity/workflow-verifier@v0.1.0
   with:
     binary: /usr/local/bin/workflow-verifier
     path: .

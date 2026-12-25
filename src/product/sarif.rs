@@ -157,7 +157,7 @@ impl Serialize for DriverView<'_> {
         let mut map = serializer.serialize_map(Some(4))?;
         map.serialize_entry(
             "informationUri",
-            "https://github.com/P4suta/workflow-verifier",
+            "https://github.com/34dipity/workflow-verifier",
         )?;
         map.serialize_entry("name", TOOL_NAME)?;
         map.serialize_entry("rules", &RulesView(self.0))?;
@@ -648,5 +648,11 @@ mod tests {
         assert_eq!(level(Severity::Error), "error");
         assert_eq!(level(Severity::Warning), "warning");
         assert_eq!(level(Severity::Note), "note");
+    }
+
+    #[test]
+    fn sarif_driver_links_the_package_repository() {
+        let driver = serde_json::to_value(DriverView(&[])).unwrap();
+        assert_eq!(driver["informationUri"], env!("CARGO_PKG_REPOSITORY"));
     }
 }

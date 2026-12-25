@@ -19,7 +19,7 @@ class ReleasePlzContractTests(unittest.TestCase):
             escaped = re.escape(version)
             self.assertRegex(
                 release_headings[0],
-                rf"^## \[{escaped}\]\(https://github\.com/P4suta/"
+                rf"^## \[{escaped}\]\(https://github\.com/34dipity/"
                 rf"workflow-verifier/releases/tag/v{escaped}\) - \d{{4}}-\d{{2}}-\d{{2}}$",
             )
 
@@ -77,7 +77,7 @@ class ReleasePlzContractTests(unittest.TestCase):
     def test_linked_release_plz_heading_is_an_allowed_contract_state(self) -> None:
         self.assert_changelog_state(
             "## [Unreleased]\n\n"
-            "## [0.1.0](https://github.com/P4suta/"
+            "## [0.1.0](https://github.com/34dipity/"
             "workflow-verifier/releases/tag/v0.1.0) - 2026-08-29\n",
             "0.1.0",
         )

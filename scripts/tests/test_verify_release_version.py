@@ -15,7 +15,7 @@ class VerifyReleaseVersionTests(unittest.TestCase):
                     "[package]",
                     'name = "workflow-verifier"',
                     "version.workspace = true",
-                    'repository = "https://github.com/P4suta/workflow-verifier"',
+                    'repository = "https://github.com/34dipity/workflow-verifier"',
                     "",
                     "[workspace]",
                     'members = ["."]',
@@ -59,7 +59,7 @@ class VerifyReleaseVersionTests(unittest.TestCase):
             encoding="utf-8",
         )
         release_heading = (
-            f"\n## [{version}](https://github.com/P4suta/workflow-verifier/"
+            f"\n## [{version}](https://github.com/34dipity/workflow-verifier/"
             f"releases/tag/v{version}) - 2026-08-29\n"
             if heading
             else ""
@@ -93,13 +93,13 @@ class VerifyReleaseVersionTests(unittest.TestCase):
     def test_release_heading_must_be_linked_unique_and_date_valid(self) -> None:
         replacements = [
             (
-                "https://github.com/P4suta/workflow-verifier/releases/tag/v1.2.3",
+                "https://github.com/34dipity/workflow-verifier/releases/tag/v1.2.3",
                 "https://example.invalid/releases/tag/v1.2.3",
                 "release link",
             ),
             (" - 2026-08-29", " - 2026-02-30", "date"),
             (
-                "## [1.2.3](https://github.com/P4suta/workflow-verifier/"
+                "## [1.2.3](https://github.com/34dipity/workflow-verifier/"
                 "releases/tag/v1.2.3) - 2026-08-29",
                 "## 1.2.3 - 2026-08-29",
                 "linked format",

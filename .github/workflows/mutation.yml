@@ -73,7 +73,7 @@ jobs:
       - name: Install immutable mutation runner
         run: >-
           opam pin add ocaml-mutants.dev
-          git+https://github.com/P4suta/ocaml-mutants.git#ff665225c110f8b71a40356bf69574b5c9a67413
+          git+https://github.com/34dipity/ocaml-mutants.git#ff665225c110f8b71a40356bf69574b5c9a67413
           --yes
       - name: Fetch immutable YAML conformance oracle
         run: >-
@@ -132,7 +132,7 @@ jobs:
       - name: Install immutable mutation runner
         run: >-
           opam pin add ocaml-mutants.dev
-          git+https://github.com/P4suta/ocaml-mutants.git#ff665225c110f8b71a40356bf69574b5c9a67413
+          git+https://github.com/34dipity/ocaml-mutants.git#ff665225c110f8b71a40356bf69574b5c9a67413
           --yes
       - name: Download canonical catalog
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1

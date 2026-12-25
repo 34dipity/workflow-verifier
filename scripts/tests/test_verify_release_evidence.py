@@ -25,7 +25,7 @@ from scripts.verify_release_evidence import (
 SUBJECT = "a" * 40
 EVIDENCE = "b" * 40
 TAG = "v0.1.0"
-REVIEW = "https://github.com/P4suta/workflow-verifier/pull/2"
+REVIEW = "https://github.com/34dipity/workflow-verifier/pull/2"
 
 
 def write_json(path: Path, value: object) -> None:
@@ -214,7 +214,7 @@ def fixture(root: Path) -> Path:
             "disclosures": DISCLOSURES,
             "findings": [],
             "independent_audit": False,
-            "maintainer": "P4suta",
+            "maintainer": "34dipity",
             "planned_tag": TAG,
             "review": REVIEW,
             "schema": "maintainer-self-audit-v2",
@@ -239,7 +239,7 @@ def fixture(root: Path) -> Path:
             },
             "disclosures": DISCLOSURES,
             "gates": gates,
-            "maintainer": "P4suta",
+            "maintainer": "34dipity",
             "planned_tag": TAG,
             "review": REVIEW,
             "schema": "release-evidence-v4",
@@ -302,7 +302,12 @@ class ReleaseEvidenceV4Tests(unittest.TestCase):
             self.assertIn("--offline", arguments)
             self.assertIn(SIGSTORE_IDENTITY, arguments)
             self.assertIn(SIGSTORE_ISSUER, arguments)
-            self.assertIn("P4suta/workflow-verifier", arguments)
+            self.assertRegex(
+                "https://github.com/34dipity/workflow-verifier/.github/workflows/"
+                "candidate.yml@refs/heads/main",
+                SIGSTORE_IDENTITY,
+            )
+            self.assertIn("34dipity/workflow-verifier", arguments)
             self.assertIn(SUBJECT, arguments)
             self.assertEqual(arguments[-1], str(payload_path))
 

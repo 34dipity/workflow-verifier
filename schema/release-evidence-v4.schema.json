@@ -116,13 +116,13 @@
       "minItems": 1,
       "type": "array"
     },
-    "maintainer": { "const": "P4suta" },
+    "maintainer": { "const": "34dipity" },
     "planned_tag": {
       "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$",
       "type": "string"
     },
     "review": {
-      "pattern": "^https://github\\.com/P4suta/workflow-verifier/(?:issues|pull)/[1-9][0-9]*(?:#.*)?$",
+      "pattern": "^https://github\\.com/34dipity/workflow-verifier/(?:issues|pull)/[1-9][0-9]*(?:#.*)?$",
       "type": "string"
     },
     "schema": { "const": "release-evidence-v4" },
