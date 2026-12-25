@@ -187,7 +187,8 @@ let to_json report =
                           [
                             ( "informationUri",
                               Json.String
-                                "https://github.com/P4suta/workflow-verifier" );
+                                "https://github.com/34dipity/workflow-verifier"
+                            );
                             ("name", Json.String "workflow-verifier");
                             ("rules", Json.Array rules);
                             ("version", Json.String report.Report.tool_version);
