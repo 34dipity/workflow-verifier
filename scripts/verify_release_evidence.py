@@ -27,12 +27,12 @@ PLATFORMS = (
     "macos-arm64",
     "macos-x86_64",
 )
-MAINTAINER = "P4suta"
+MAINTAINER = "34dipity"
 MAINTAINER_EMAIL = "42543015+P4suta@users.noreply.github.com"
 SIGNATURE_NAMESPACE = "workflow-verifier-release"
 SIGSTORE_ISSUER = "https://token.actions.githubusercontent.com"
 SIGSTORE_IDENTITY = (
-    r"^https://github\.com/P4suta/workflow-verifier/\.github/workflows/"
+    r"^https://github\.com/34dipity/workflow-verifier/\.github/workflows/"
     r"(candidate|sign-windows)\.yml@refs/(heads/main|tags/v[0-9]+\.[0-9]+\.[0-9]+"
     r"(?:-[0-9A-Za-z.-]+)?)$"
 )
@@ -41,7 +41,7 @@ DIGEST = re.compile(r"^sha256:[0-9a-f]{64}$")
 REVISION = re.compile(r"^[0-9a-f]{40}$")
 TAG = re.compile(r"^v[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?$")
 REVIEW_URL = re.compile(
-    r"^https://github\.com/P4suta/workflow-verifier/(?:issues|pull)/[1-9][0-9]*(?:#[^\s]+)?$"
+    r"^https://github\.com/34dipity/workflow-verifier/(?:issues|pull)/[1-9][0-9]*(?:#[^\s]+)?$"
 )
 
 ROOT_FIELDS = {
@@ -284,7 +284,7 @@ def _verify_sigstore_bundle(
             "--certificate-oidc-issuer",
             SIGSTORE_ISSUER,
             "--certificate-github-workflow-repository",
-            "P4suta/workflow-verifier",
+            "34dipity/workflow-verifier",
             "--certificate-github-workflow-sha",
             subject_commit,
             str(payload),
@@ -570,7 +570,7 @@ def verify(
     if manifest["planned_tag"] != tag:
         raise ValueError("release evidence planned_tag does not match the release tag")
     if manifest["maintainer"] != MAINTAINER:
-        raise ValueError("release evidence maintainer must be P4suta")
+        raise ValueError("release evidence maintainer must be 34dipity")
     review = manifest["review"]
     if not isinstance(review, str) or not REVIEW_URL.fullmatch(review):
         raise ValueError("release evidence review must be a repository issue or pull request")
